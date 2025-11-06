@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin-left: 30px;
+            height: 100vh;
+            
+        }
+        .botao input{
+            padding: 5px;
+            margin-bottom: 10px;
+            
+        }
+        button{
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+        button:hover{
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>Verificador de Senhas</h1>
+    <div class="botao">
+        <input type="password" name="senha" id="senha1" placeholder="Digite sua senha"> <br>
+        <input type="password" name="senha" id="senha2" placeholder="Confirme sua senha"> <br>
+    </div>
+    <button onclick="verificarsenha()">Verificar</button>
+    <p id="mensagem"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
